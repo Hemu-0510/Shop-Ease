@@ -37,5 +37,4 @@ ShopEase is a simple e-commerce website developed to demonstrate the basic conce
 ## Author
 M. Hemalatha
 
-## Project Type
-Web Development Project
+
