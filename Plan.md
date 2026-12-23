@@ -20,7 +20,6 @@ ShopEase is an e-commerce website UI planning project designed to provide users 
 
 ## Tools Used
 - Figma – UI design and wireframe creation
-- ChatGPT – AI-assisted project planning and review
 - GitHub – Project documentation and submission
 
 ## User Flow
